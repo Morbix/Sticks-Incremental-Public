@@ -20,4 +20,6 @@ Issues are public, so please do not include personal information.
 
 **How do I change the volume or turn off haptics?** Tap Options on the main menu.
 
+**How do I turn off usage data?** Tap Options on the main menu, then Usage data. For requests about your data, see the Privacy Policy below: please do not post them as issues, which are public.
+
 [Privacy Policy](privacy_en.md)
