@@ -45,7 +45,7 @@ The App does not ask for a name, contact details or age, and we do not knowingly
 
 ## Your rights
 
-You can ask us for access to your usage data, or for its correction or deletion, by writing to **morbin_@hotmail.com**. Since the data has no name or email in it, we may need details about your device and when you played to find it. If you are in the European Economic Area, the United Kingdom or Switzerland, you can also withdraw your consent in Options and complain to your local data protection authority.
+You can ask us for access to your usage data, or for its correction or deletion, by writing to **hgmorbin@gmail.com**. Since the data has no name or email in it, we may need details about your device and when you played to find it. If you are in the European Economic Area, the United Kingdom or Switzerland, you can also withdraw your consent in Options and complain to your local data protection authority.
 
 ## Retention
 
@@ -57,6 +57,6 @@ If a future version changes any of this, we will update this page before releasi
 
 ## Contact
 
-**Henrique Morbin** — morbin_@hotmail.com
+**Henrique Morbin** — hgmorbin@gmail.com
 
 For questions about the game itself, visit our [support page](support.md).
